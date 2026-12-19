@@ -1,0 +1,19 @@
+{
+  "sources": [
+    {
+      "type": "directory",
+      "source": "mcd1",
+      "prefix": "mcd1/"
+    },
+    {
+      "type": "directory",
+      "source": "mcd2",
+      "prefix": "mcd2/"
+    },
+    {
+      "type": "directory",
+      "source": "mcl",
+      "prefix": "mcl/"
+    }
+  ]
+}

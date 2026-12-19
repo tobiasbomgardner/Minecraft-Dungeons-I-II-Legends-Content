@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "entries": [
+    "mcdl_content:remove_disabled_enchants"
+  ]
+}

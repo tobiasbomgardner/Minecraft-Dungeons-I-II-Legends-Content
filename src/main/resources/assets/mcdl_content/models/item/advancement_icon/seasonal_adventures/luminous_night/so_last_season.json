@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "mcdl_content:mcd1/gui/advancement_icons/seasonal_adventures/luminous_night/so_last_season"
+    }
+}

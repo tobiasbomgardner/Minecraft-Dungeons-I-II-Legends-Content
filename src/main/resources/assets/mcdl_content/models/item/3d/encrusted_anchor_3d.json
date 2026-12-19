@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mcdl_content:mcd1/item/3d/hidden_depths/unique/encrusted_anchor"
+  }
+}

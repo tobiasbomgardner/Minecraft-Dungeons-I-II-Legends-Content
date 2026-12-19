@@ -1,0 +1,46 @@
+package net.weirdninja9.mcdl.datagen.loot;
+
+import net.minecraft.data.loot.BlockLootSubProvider;
+import net.minecraft.world.flag.FeatureFlags;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.enchantment.Enchantments;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.storage.loot.LootTable;
+import net.minecraft.world.level.storage.loot.entries.LootItem;
+import net.minecraft.world.level.storage.loot.functions.ApplyBonusCount;
+import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
+import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
+import net.minecraftforge.registries.RegistryObject;
+import net.weirdninja9.mcdl.init.MCDLBlocks;
+
+import java.util.Set;
+
+public class ModBlockLootTables extends BlockLootSubProvider {
+    public ModBlockLootTables() {
+        super(Set.of(), FeatureFlags.REGISTRY.allFlags());
+    }
+
+    @Override
+    protected void generate() {
+        /*Example uses:
+        this.dropSelf(MCDLBlocks.ALL.get("BLOCK_NAME").get());
+
+        Make a loot table for shattered shard ores, but there is no XP
+        this.add(MCDLBlocks.ALL.get("ORE_BLOCK").get(),
+                block -> createShatteredShardOreDrops(MCDLBlocks.ALL.get("ORE_BLOCK").get(),
+                        MCDLItems.ALL.get("ORE_DROP").get(), 2.0f ,3.0f));*/
+    }
+
+    protected LootTable.Builder createShatteredShardOreDrops(Block block, Item item, float minDropCount, float maxDropCount) {
+        return createSilkTouchDispatchTable(block,
+                this.applyExplosionDecay(block,
+                        LootItem.lootTableItem(item)
+                                .apply(SetItemCountFunction.setCount(UniformGenerator.between(minDropCount, maxDropCount)))
+                                .apply(ApplyBonusCount.addOreBonusCount(Enchantments.BLOCK_FORTUNE))));
+    }
+
+    @Override
+    protected Iterable<Block> getKnownBlocks() {
+        return MCDLBlocks.BLOCKS.getEntries().stream().map(RegistryObject::get)::iterator;
+    }
+}

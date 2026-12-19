@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "mcdl_content:mcd1/gui/advancement_icons/seasonal_adventures/fauna_faire/same_to_you_buddy_2"
+    }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "loader": "forge:item_layers",
+  "textures": {
+    "layer0": "mcdl_content:mcd1/item/3d/flames_of_the_nether/unique/mechanized_sawblade"
+  }
+}

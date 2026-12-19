@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "mcdl_content:mcd1/item/flat/flames_of_the_nether/broken_sawblade"
+  }
+}

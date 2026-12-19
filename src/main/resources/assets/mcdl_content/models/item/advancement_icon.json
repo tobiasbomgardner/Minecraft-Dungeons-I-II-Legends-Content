@@ -1,0 +1,632 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "minecraft:item/barrier"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "custom_model_data": 1
+            },
+            "model": "mcdl_content:item/advancement_icon/base/a_friend_in_need"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 2
+            },
+            "model": "mcdl_content:item/advancement_icon/base/a_piglins_best_friend"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 3
+            },
+            "model": "mcdl_content:item/advancement_icon/base/ancient_hunter"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 4
+            },
+            "model": "mcdl_content:item/advancement_icon/base/apprentice_adventurer"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 5
+            },
+            "model": "mcdl_content:item/advancement_icon/base/back_to_back"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 6
+            },
+            "model": "mcdl_content:item/advancement_icon/base/bad_omen_good_loot"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 7
+            },
+            "model": "mcdl_content:item/advancement_icon/base/blast_radius"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 8
+            },
+            "model": "mcdl_content:item/advancement_icon/base/break_the_spell"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 9
+            },
+            "model": "mcdl_content:item/advancement_icon/base/built_on_sand_set_in_stone"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 10
+            },
+            "model": "mcdl_content:item/advancement_icon/base/cha_ching"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 11
+            },
+            "model": "mcdl_content:item/advancement_icon/base/diamond_sword"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 12
+            },
+            "model": "mcdl_content:item/advancement_icon/base/expert_explorer"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 13
+            },
+            "model": "mcdl_content:item/advancement_icon/base/fancy_that"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 14
+            },
+            "model": "mcdl_content:item/advancement_icon/base/happy_camper"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 15
+            },
+            "model": "mcdl_content:item/advancement_icon/base/high_and_dry"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 16
+            },
+            "model": "mcdl_content:item/advancement_icon/base/high_treason"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 17
+            },
+            "model": "mcdl_content:item/advancement_icon/base/homecoming"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 22
+            },
+            "model": "mcdl_content:item/advancement_icon/base/life_of_the_party"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 23
+            },
+            "model": "mcdl_content:item/advancement_icon/base/locally_sourced"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 24
+            },
+            "model": "mcdl_content:item/advancement_icon/base/maxed_out_and_geared_up"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 25
+            },
+            "model": "mcdl_content:item/advancement_icon/base/more_for_me"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 26
+            },
+            "model": "mcdl_content:item/advancement_icon/base/om_nom_nom"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 27
+            },
+            "model": "mcdl_content:item/advancement_icon/base/oooh_shiny"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 28
+            },
+            "model": "mcdl_content:item/advancement_icon/base/out_of_the_woods"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 29
+            },
+            "model": "mcdl_content:item/advancement_icon/base/passive_aggressive"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 30
+            },
+            "model": "mcdl_content:item/advancement_icon/base/pet_the_dog"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 31
+            },
+            "model": "mcdl_content:item/advancement_icon/base/post_post_apocalypse"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 32
+            },
+            "model": "mcdl_content:item/advancement_icon/base/repeat_customer"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 33
+            },
+            "model": "mcdl_content:item/advancement_icon/base/saved_the_overworld"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 34
+            },
+            "model": "mcdl_content:item/advancement_icon/base/scrappy_scout"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 35
+            },
+            "model": "mcdl_content:item/advancement_icon/base/seriously_overpowered"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 36
+            },
+            "model": "mcdl_content:item/advancement_icon/base/the_eponymous_squid"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 37
+            },
+            "model": "mcdl_content:item/advancement_icon/base/the_plot_thickens"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 38
+            },
+            "model": "mcdl_content:item/advancement_icon/base/wooden_sword"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 39
+            },
+            "model": "mcdl_content:item/advancement_icon/base/worked_like_a_charm"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 40
+            },
+            "model": "mcdl_content:item/advancement_icon/creeping_winter/chill_out"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 41
+            },
+            "model": "mcdl_content:item/advancement_icon/creeping_winter/frozen_fists"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 43
+            },
+            "model": "mcdl_content:item/advancement_icon/creeping_winter/lone_champion"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 44
+            },
+            "model": "mcdl_content:item/advancement_icon/creeping_winter/lost_in_the_snow"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 45
+            },
+            "model": "mcdl_content:item/advancement_icon/creeping_winter/smooth_operator"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 46
+            },
+            "model": "mcdl_content:item/advancement_icon/echoing_void/avoidable"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 47
+            },
+            "model": "mcdl_content:item/advancement_icon/echoing_void/burning_up"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 48
+            },
+            "model": "mcdl_content:item/advancement_icon/echoing_void/divers_dozen"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 49
+            },
+            "model": "mcdl_content:item/advancement_icon/echoing_void/end_run"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 50
+            },
+            "model": "mcdl_content:item/advancement_icon/echoing_void/heartbreaker"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 51
+            },
+            "model": "mcdl_content:item/advancement_icon/echoing_void/i_need_them_all"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 53
+            },
+            "model": "mcdl_content:item/advancement_icon/echoing_void/take_the_high_road"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 54
+            },
+            "model": "mcdl_content:item/advancement_icon/echoing_void/to_the_end"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 55
+            },
+            "model": "mcdl_content:item/advancement_icon/echoing_void/treasure_trove"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 56
+            },
+            "model": "mcdl_content:item/advancement_icon/flames_of_the_nether/acclaimed_acrobat"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 57
+            },
+            "model": "mcdl_content:item/advancement_icon/flames_of_the_nether/ear_protection_recommended"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 59
+            },
+            "model": "mcdl_content:item/advancement_icon/flames_of_the_nether/nether_been_better"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 60
+            },
+            "model": "mcdl_content:item/advancement_icon/flames_of_the_nether/trial_by_fire"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 61
+            },
+            "model": "mcdl_content:item/advancement_icon/hidden_depths/bubble_trouble"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 62
+            },
+            "model": "mcdl_content:item/advancement_icon/hidden_depths/feeling_bubbly"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 63
+            },
+            "model": "mcdl_content:item/advancement_icon/hidden_depths/glow_and_behold"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 64
+            },
+            "model": "mcdl_content:item/advancement_icon/hidden_depths/gone_fishin"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 65
+            },
+            "model": "mcdl_content:item/advancement_icon/hidden_depths/iceologers_revenge"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 67
+            },
+            "model": "mcdl_content:item/advancement_icon/hidden_depths/lost_power"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 68
+            },
+            "model": "mcdl_content:item/advancement_icon/hidden_depths/save_your_breath"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 69
+            },
+            "model": "mcdl_content:item/advancement_icon/hidden_depths/seafood_skewer"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 70
+            },
+            "model": "mcdl_content:item/advancement_icon/hidden_depths/turn_the_tide"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 71
+            },
+            "model": "mcdl_content:item/advancement_icon/howling_peaks/a_taste_of_their_own_medicine"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 72
+            },
+            "model": "mcdl_content:item/advancement_icon/howling_peaks/dress_for_success"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 73
+            },
+            "model": "mcdl_content:item/advancement_icon/howling_peaks/giant_slayer"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 74
+            },
+            "model": "mcdl_content:item/advancement_icon/howling_peaks/herd_mentality"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 76
+            },
+            "model": "mcdl_content:item/advancement_icon/howling_peaks/rampart_rampage"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 77
+            },
+            "model": "mcdl_content:item/advancement_icon/howling_peaks/taming_the_storm"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 78
+            },
+            "model": "mcdl_content:item/advancement_icon/howling_peaks/whirlwind_warrior"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 79
+            },
+            "model": "mcdl_content:item/advancement_icon/howling_peaks/wooly_wisdom"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 80
+            },
+            "model": "mcdl_content:item/advancement_icon/jungle_awakens/abomination_domination"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 82
+            },
+            "model": "mcdl_content:item/advancement_icon/jungle_awakens/jungle_fungus"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 83
+            },
+            "model": "mcdl_content:item/advancement_icon/jungle_awakens/leader_of_the_pack"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 84
+            },
+            "model": "mcdl_content:item/advancement_icon/jungle_awakens/pandamonium"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 85
+            },
+            "model": "mcdl_content:item/advancement_icon/jungle_awakens/survival_skills"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 86
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/cloudy_climb/fashionable_climber"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 87
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/cloudy_climb/golden_gauntlet"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 88
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/cloudy_climb/indomitable"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 90
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/cloudy_climb/meet_and_greet"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 91
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/cloudy_climb/so_many_stairs"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 92
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/cloudy_climb/staff_only"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 93
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/cloudy_climb/tower_power"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 94
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/cloudy_climb/trendsetter"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 95
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/cloudy_climb/well_seasoned"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 96
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/fauna_faire/a_b_bee_bee_bee_bee_bee"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 97
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/fauna_faire/adorable-explorer"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 98
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/fauna_faire/alpha_centurion"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 99
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/fauna_faire/customized_customer"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 100
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/fauna_faire/desert_dynamo"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 102
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/fauna_faire/same_to_you_buddy_2"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 103
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/fauna_faire/soul_powered"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 104
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/fauna_faire/thanks_but_no_thanks"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 105
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/fauna_faire/treetop_trespasser"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 106
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/fauna_faire/treetop_untangled"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 107
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/luminous_night/back_from_whence_you_came"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 108
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/luminous_night/creeper_in_the_woods"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 109
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/luminous_night/daily_destroyer"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 110
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/luminous_night/goal_driven"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 111
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/luminous_night/hot_footed_hero"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 112
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/luminous_night/how_does_it_all_fit"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 114
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/luminous_night/mine_is-cuter_than_yours"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 115
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/luminous_night/same_to_you_buddy"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 116
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/luminous_night/so_last_season"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 117
+            },
+            "model": "mcdl_content:item/advancement_icon/seasonal_adventures/luminous_night/tower_tourist"
+        }
+    ]
+}

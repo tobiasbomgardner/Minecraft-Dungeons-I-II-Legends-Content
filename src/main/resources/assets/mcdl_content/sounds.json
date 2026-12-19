@@ -1,0 +1,14 @@
+{
+  "enchantment_point_gained": {
+    "subtitle": "subtitles.mcdl_content.enchantment_point_gained",
+    "sounds": [
+      "mcdl_content:mcd1/enchanting_system/enchantment_point_gained"
+    ]
+  },
+  "enchantment_point_lost": {
+    "subtitle": "subtitles.mcdl_content.enchantment_point_lost",
+    "sounds": [
+      "mcdl_content:mcd1/enchanting_system/enchantment_point_lost"
+    ]
+  }
+}

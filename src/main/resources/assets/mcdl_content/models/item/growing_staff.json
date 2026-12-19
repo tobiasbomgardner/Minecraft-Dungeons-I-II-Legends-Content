@@ -1,0 +1,24 @@
+{
+  "loader": "forge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "mcdl_content:item/3d/growing_staff_3d"
+  },
+  "perspectives": {
+    "ground": {
+      "parent": "mcdl_content:item/flat/growing_staff_hand"
+    },
+    "firstperson_righthand": {
+      "parent": "mcdl_content:item/flat/growing_staff_hand"
+    },
+    "firstperson_lefthand": {
+      "parent": "mcdl_content:item/flat/growing_staff_hand"
+    },
+    "thirdperson_righthand": {
+      "parent": "mcdl_content:item/flat/growing_staff_hand"
+    },
+    "thirdperson_lefthand": {
+      "parent": "mcdl_content:item/flat/growing_staff_hand"
+    }
+  }
+}

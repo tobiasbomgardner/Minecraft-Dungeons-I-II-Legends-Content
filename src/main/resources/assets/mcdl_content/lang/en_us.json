@@ -1,0 +1,60 @@
+{
+  "_COMMENT": "ITEMS",
+  "item.mcdl_content.advancement_icon": "Advancement Icon",
+  "item.mcdl_content.axe": "Axe",
+  "item.mcdl_content.firebrand": "Firebrand",
+  "item.mcdl_content.highland_axe": "Highland Axe",
+  "item.mcdl_content.battlestaff": "Battlestaff",
+  "item.mcdl_content.battlestaff_of_terror": "Battlestaff of Terror",
+  "item.mcdl_content.growing_staff": "Growing Staff",
+  "item.mcdl_content.backstabber": "Backstabber",
+  "item.mcdl_content.swift_striker": "Swift Striker",
+  "item.mcdl_content.boneclub": "Boneclub",
+  "item.mcdl_content.bone_cudgel": "Bone Cudgel",
+  "item.mcdl_content.anchor": "Anchor",
+  "item.mcdl_content.encrusted_anchor": "Encrusted Anchor",
+  "item.mcdl_content.broken_sawblade": "Broken Sawblade",
+  "item.mcdl_content.mechanized_sawblade": "Mechanized Sawblade",
+
+  "_COMMENT": "BLOCKS",
+  "block.mcdl_content.": "",
+
+  "_COMMENT": "SUBTITLES",
+  "subtitles.mcdl_content.enchantment_point_gained": "Enchantment Point Gained",
+  "subtitles.mcdl_content.enchantment_point_lost": "Enchantment Point Lost",
+
+  "_COMMENT": "MOBS",
+  "entity.mcdl_content.": "",
+
+  "_COMMENT": "ENTITIES",
+  "entity.mcdl_content.": "",
+
+  "_COMMENT": "DAMAGE_TYPES",
+  "death.attack.mcdl_content.": "",
+  "death.attack.mcdl_content..player": "",
+
+  "_COMMENT": "EFFECTS",
+  "effect.mcdl_content.": "",
+
+  "_COMMENT": "GUI",
+  "gui.mcdl_content.": "",
+
+  "_COMMENT": "CREATIVE TABS",
+  "creativetabs.mcdl_content.mcd1_base": "MCD1 Base Game",
+  "creativetabs.mcdl_content.the_jungle_awakens": "The Jungle Awakens",
+  "creativetabs.mcdl_content.creeping_winter": "Creeping Winter",
+  "creativetabs.mcdl_content.howling_peaks": "Howling Peaks",
+  "creativetabs.mcdl_content.flames_of_the_nether": "Flames of The Nether",
+  "creativetabs.mcdl_content.hidden_depths": "Hidden Depths",
+  "creativetabs.mcdl_content.echoing_void": "Echoing Void",
+  "creativetabs.mcdl_content.seasonal_adventures": "Seasonal Adventures",
+  "creativetabs.mcdl_content.mcd2_base": "MCD2 Base Game",
+  "creativetabs.mcdl_content.the_humblers_awaken": "The Humbler's Awaken",
+  "creativetabs.mcdl_content.legends": "Minecraft Legends",
+
+  "_COMMENT": "ADVANCEMENTS",
+  "advancement.mcdl_content.": "",
+
+  "_COMMENT": "CONFIGS",
+  "config.mcdl_content.": ""
+}
